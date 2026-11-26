@@ -1,4 +1,6 @@
 <div align="center">
+  
+<img src="https://raw.githubusercontent.com/Hatemshalaby15071979/Helix-Solutions/main/assets/helix-solutions-logo.png" alt="Helix Solutions" width="72" height="72" style="margin-bottom:0.5rem">
 
 # Helix Education
 
@@ -10,6 +12,11 @@
 **A learning engine that keeps a learner's record as evidence — replayable, inspectable, and sealed so a score can't be quietly changed.**
 
 </div>
+
+<p float="left">
+  <strong>Helix Education 2.1.1</strong><br>
+  <span style="font-size:0.9em;color:#93aaa0">by Helix Solutions</span>
+</p>
 
 ## What it is
 
