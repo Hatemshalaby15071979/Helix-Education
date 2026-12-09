@@ -5,20 +5,6 @@
 # Helix Education
 
 
-<!-- badges:start -->
-
-[![CI](https://github.com/Hatemshalaby15071979/Helix-Education/actions/workflows/.github/workflows/secret-scan.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Helix-Education/actions)
-![licence](https://img.shields.io/badge/licence-MIT-blue)
-[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Helix-Education)](https://github.com/Hatemshalaby15071979/Helix-Education/commits/main)
-![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
-
-*Measured 2026-12-10 — CI **success**; head `a97b6ae` (2026-12-09); Python.*
-
-<!-- No static test or coverage count is shown here: a frozen
-     number decays silently. Run the suite for a current figure;
-     the CI badge above is the live status. -->
-<!-- badges:end -->
-
 [![CI](https://github.com/Hatemshalaby15071979/Helix-Education/actions/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Helix-Education/actions)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
 ![python](https://img.shields.io/badge/python-3.11%2B%20%E2%80%93%203.13-3776ab)
@@ -32,6 +18,21 @@
   <strong>Helix Education 2.1.1</strong><br>
   <span style="font-size:0.9em;color:#93aaa0">by Helix Solutions</span>
 </p>
+
+
+<!-- badges:start -->
+
+[![CI](https://github.com/Hatemshalaby15071979/Helix-Education/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Helix-Education/actions)
+![licence](https://img.shields.io/badge/licence-MIT-blue)
+[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Helix-Education)](https://github.com/Hatemshalaby15071979/Helix-Education/commits/main)
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
+
+*Measured 2026-12-10 — CI **success**; head `a97b6ae` (2026-12-09); Python.*
+
+<!-- No static test or coverage count is shown here: a frozen
+     number decays silently. Run the suite for a current figure;
+     the CI badge above is the live status. -->
+<!-- badges:end -->
 
 ## What it is
 
